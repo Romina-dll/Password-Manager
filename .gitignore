@@ -1,0 +1,73 @@
+# ── Build Output ─────────────────────────────────────────
+bin/
+obj/
+
+# ── .NET ─────────────────────────────────────────────────
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ── ASP.NET Core ─────────────────────────────────────────
+**/Properties/launchSettings.json
+
+# ── Visual Studio ─────────────────────────────────────────
+.vs/
+*.rsuser
+*.MojoSolution
+*.sln.iml
+
+# ── Visual Studio Code ────────────────────────────────────
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ── Rider ─────────────────────────────────────────────────
+.idea/
+*.sln.iml
+
+# ── macOS ─────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# ── NuGet ─────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/build/
+nuget.config
+
+# ── Environment & Secrets ────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+appsettings.Development.json
+appsettings.Production.json
+secrets.json
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Database ──────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Test Results ──────────────────────────────────────────
+TestResults/
+coverage/
+*.trx
+*.coveragexml
+
+# ── Publish Output ────────────────────────────────────────
+publish/
